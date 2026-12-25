@@ -20,6 +20,7 @@
 - Verdict: **fail** - not above the supervised-only reference
 - test top-1 (36 classes): **0.8725** (reference: 0.8739)
 - Training loss, first 10 % -> last 10 % of steps: 1.00765 -> 0.18751
+- Re-check with 10x training steps: **pass** - test top-1 (36 classes) = 0.8977 (reference 0.8392)
 - Our setup is a small, simplified benchmark with a fixed budget and no tuning (see the docstring of the
   script in `code/`), so the cause may be our simplification rather than the method.
 
